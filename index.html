@@ -55,6 +55,8 @@
   <p><strong>Rubrica (contatti).</strong> Se scegli un destinatario dalla rubrica, l'app legge il nome e il numero o l'email di quel contatto solo per inserirlo nella regola. Non copia né trasmette l'intera rubrica.</p>
   <p><strong>Invio email (SMTP).</strong> Se attivi l'invio automatico via email, inserisci un indirizzo Gmail e una "password per le app". Questi dati sono salvati solo sul tuo dispositivo e usati esclusivamente per inviare i messaggi tramite i server di Google (Gmail). Non sono mai comunicati allo sviluppatore.</p>
   <p><strong>Invio SMS.</strong> Se una regola usa gli SMS e concedi il permesso "Invia SMS", BATONKEY invia in automatico il messaggio previsto dalla regola ai numeri che hai scelto, dalla SIM del telefono. Gli SMS non vengono letti né raccolti, e nulla passa dallo sviluppatore. Eventuali costi dipendono dalla tua tariffa.</p>
+  <p><strong>Colleghi del team (Host e Guest).</strong> Il telefono principale (Host) può tenere un elenco di colleghi: nome, numero di telefono e/o email, inseriti da chi usa l'app. Ogni collega riceve un QR personale, valido 24 ore, che contiene il proprio nome e i recapiti dell'Host; il QR viene condiviso solo da chi usa l'app, con lo strumento che sceglie. Sul telefono del collega (Guest) restano solo questi dati. Quando il collega prenota, il suo telefono invia all'Host un SMS o un'email con l'operatore scelto e una sigla di quattro lettere; l'Host la usa per inoltrargli il messaggio. Prenotazioni e statistiche per collega restano sul telefono dell'Host. Nulla passa dallo sviluppatore.</p>
+  <p><strong>Fotocamera e foto.</strong> Il Guest può leggere il QR con la fotocamera (tramite il servizio di scansione di Google Play) oppure da un'immagine che sceglie. L'immagine è letta solo sul dispositivo e non viene conservata né trasmessa.</p>
   <p><strong>Blocco con PIN/impronta.</strong> Se attivi il blocco, del PIN è salvata solo un'impronta crittografica (hash), sul dispositivo. Il PIN in chiaro non è mai memorizzato.</p>
 
   <h2>Dove finiscono i dati</h2>
@@ -63,6 +65,7 @@
     <li><strong>Verso i destinatari da te scelti:</strong> il messaggio, quando sei tu a inoltrarlo.</li>
     <li><strong>Verso Google (Gmail):</strong> solo se usi l'invio email, i messaggi passano dai server Gmail come una normale email inviata dal tuo account.</li>
     <li><strong>Verso Google (Drive):</strong> solo se attivi tu il backup su Google Drive, una copia di regole, gruppi, mittenti, notifiche archiviate e impostazioni viene salvata nel tuo spazio Google Drive, in una cartella riservata all'app. BATONKEY chiede a Google il permesso più ristretto: vede solo i file che ha creato lei, non il resto del tuo Drive. Per questo accesso Google comunica all'app l'indirizzo email dell'account, che resta sul dispositivo.</li>
+    <li><strong>Verso Google (Drive), elenco degli operatori:</strong> se l'Host ha attivato Google Drive, l'elenco degli operatori del team (per esempio «TIM», «VODAFONE») e la durata della prenotazione sono salvati in un file del suo Drive leggibile da chi ne possiede il collegamento, così i telefoni dei colleghi lo tengono aggiornato. Il file non contiene nomi, numeri, email né messaggi.</li>
   </ul>
 
   <h2>Backup</h2>
